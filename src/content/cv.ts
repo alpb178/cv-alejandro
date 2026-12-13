@@ -341,12 +341,12 @@ export const ownProjects: Project[] = [
     stack: ["Next.js", "NestJS", "Prisma", "Cloudinary"],
   },
   {
-    name: "Invoices",
-    url: "https://invoices.corpsc.com",
+    name: "CorpSC Wallet",
+    url: "https://wallet.corpsc.com",
     kind: "own",
     summary: {
-      es: "Generador y gestor de facturas en PDF, web y app móvil, en producción.",
-      en: "PDF invoice generator and manager, web and mobile app, in production.",
+      es: "Facturas en PDF y monedero personal sincronizado, web y app móvil, en producción.",
+      en: "PDF invoices and a synced personal wallet, web and mobile app, in production.",
     },
     stack: ["Next.js", "NestJS", "Prisma", "Expo"],
   },
